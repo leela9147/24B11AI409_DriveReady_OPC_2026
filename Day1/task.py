@@ -22,22 +22,6 @@ print(response.choices[0].message.content)
 for i in range(3):
     response = client.chat.completions.create(
         model="openai/gpt-oss-20b",
-        temperature=0.2,
-        messages=[
-            {
-                "role": "user",
-                "content": "Write a catchy one-line tagline for an agro pesticides shop."
-            }
-        ]
-    )
-
-    print(f"Response {i+1}:")
-    print(response.choices[0].message.content)
-    print()
-
-for i in range(3):
-    response = client.chat.completions.create(
-        model="openai/gpt-oss-20b",
         temperature=1.2,
         messages=[
             {
